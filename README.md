@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://www.linkedin.com/in/leovtavares/">
+    <img src="https://raw.githubusercontent.com/leovtavares/leovtavares/main/assets/banner.png" alt="Leonardo Tavares" width="1024" />
+  </a>
+</p>
+
 [English](#english) | [Português](#português)
 
 <a id="english"></a>
